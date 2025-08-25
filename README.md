@@ -13,8 +13,6 @@ This was a **group project**.
 - Contributing to few parts of the **frontend UI** (using HTML, CSS)
 - Handling **PHP form validation and logic** to ensure accurate data input
 
-Other team members worked on backend development, database management, email functionality, and the admin panel.
-
 ## 🧰 Technologies Used
 
 - **Frontend:** HTML, CSS, Bootstrap, JavaScript  
